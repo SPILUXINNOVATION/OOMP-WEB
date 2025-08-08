@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" viewBox="0 0 40 40">
+  <!-- Generator: Adobe Illustrator 29.5.0, SVG Export Plug-In . SVG Version: 2.1.0 Build 137)  -->
+  <defs>
+    <style>
+      .st0 {
+        fill: none;
+      }
+
+      .st1 {
+        isolation: isolate;
+      }
+
+      .st2 {
+        clip-path: url(#clippath);
+      }
+    </style>
+    <clipPath id="clippath">
+      <circle class="st0" cx="20" cy="20" r="20.4"/>
+    </clipPath>
+  </defs>
+  <g id="Layer_1-2">
+    <g class="st2">
+      <image class="st1" width="2000" height="2000" transform="translate(-1.5 -1.5) scale(0)" xlink:href="../../../../../../../amnesiabits/Downloads/dex-screener-seeklogo.png"/>
+    </g>
+  </g>
+</svg>
